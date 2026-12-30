@@ -1,0 +1,18 @@
+{
+  "alpine": {
+    "title": "Alpine Pass",
+    "duration": 64.0
+  },
+  "ocean": {
+    "title": "Coastal Highway",
+    "duration": 64.0
+  },
+  "city": {
+    "title": "Night Grid",
+    "duration": 64.0
+  },
+  "reef": {
+    "title": "Tidal Reef",
+    "duration": 64.0
+  }
+}

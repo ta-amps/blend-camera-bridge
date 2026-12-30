@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene review · Atlas</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./review.css">
+<script type="importmap">
+  {"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}
+</script>
+<body>
+  <header><div><small>ATLAS &nbsp; / &nbsp; SCENE REVIEW</small><h1 id="name">Opening scene…</h1></div>
+    <div id="views">
+      <label>Camera<select id="view"></select></label>
+      <label>Animation<select id="clip"></select></label>
+    </div>
+  </header>
+  <main><canvas id="screen" aria-label="Three.js scene preview"></canvas><p role="alert" hidden id="error"></p></main>
+  <footer>
+    <div id="details"><strong id="shot" aria-live="off"></strong><span id="format"></span></div>
+    <div id="controls">
+      <button id="prev" aria-label="Previous frame">‹</button>
+      <button id="play">Play</button>
+      <button id="next" aria-label="Next frame">›</button>
+      <div id="bar"><input aria-label="Source frame" id="seek" type="range" min="0" max="0" value="0"><div id="marks"></div></div>
+      <output id="frame"></output>
+    </div>
+    <div id="guides"><span>Space plays or pauses. Arrow keys step one frame.</span><span id="hint"></span></div>
+  </footer>
+  <script type="module" src="./viewer.mjs"></script>
+</body>
+</html>

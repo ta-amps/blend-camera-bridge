@@ -1,0 +1,13 @@
+{
+  "name": "blend-camera-bridge",
+  "version": "1.0.0",
+  "description": "Local video shot/LK-RANSAC camera-motion analyzer and Blender-to-Three.js evaluated camera timeline handoff verified against world_to_camera_view.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test exchange/tests/timeline.test.mjs"
+  },
+  "devDependencies": {
+    "three": "0.180.0"
+  }
+}
